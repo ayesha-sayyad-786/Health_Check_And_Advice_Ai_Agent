@@ -47,23 +47,25 @@ graph TD
         C["<i class='fa fa-robot'></i> HealthAnalysisAgent"]
     end
 
-    subgraph "Reporting Module"
+    subgraph "Reporting & Utilities"
         direction TB
         D["<i class='fa fa-cogs'></i> HealthReportBuilder"]
+        F["<i class='fa fa-file-pdf'></i> PDFGenerator"]
     end
 
     subgraph "External Services"
         direction TB
-        E["<i class='fa fa-brain'></i> Gemini API"]
+        G["<i class='fa fa-brain'></i> Gemini API"]
     end
 
     A --> B
     A --> C
     A --> D
+    A --> F
 
-    B --> E
-    C --> E
-    D --> E
+    B --> G
+    C --> G
+    D --> G
 
     style A fill:#00796b,stroke:#fff,stroke-width:2px,color:#fff
 ```
